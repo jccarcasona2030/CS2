@@ -1,6 +1,5 @@
 # CS2 Group 10
-This is the repository of [name] from Group 10 together with {members}
-
+This is the repository of Jude Christian A. Carcasona from Group 10 together with Rhiane Caye N. Salubre and Venice Richzyl Mae T. Alquizar
 
 # Weekly Study Planner: A guide to full filling your project’s ultimate goal
 
